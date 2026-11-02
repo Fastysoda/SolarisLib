@@ -1,11 +1,11 @@
-###### Effective 2026.11.01
+###### Effective 2026.11.02 (Version #2 Latest)
 ## SolarisLib v.0.1 (alpha)
 
 
 >[!NOTE]
 >Rough draft (not final)
 >
->May become part of official TrcLib - FLL
+>May become part of official TrcLib - FLL in the future
 
 <br>
 
@@ -27,30 +27,29 @@ Started by a TRC veteran in Bellevue International School, SolarisLib brings rel
 - **Lightweight** - Built using vanilla LEGO Micropython using no other external imports.
 <br><br>
 
-How it works:
+### How it works:
 Placeholder
 <br><br>
 
-Setup: deploying the library
-- Download and open the file “root”.
+### Setup: deploying the library
+- Download and open the file `root` (specify name).
 - Connect to your hub.
-- Make sure you run this on an obscure slot (such as slot 19).
+- Make sure you run this on an obscure slot (such as slot `19`).
 - Run the code.
 <br><br>
 
-Application:
-- There are __ submodules:
+### Application:
+- There are `???` submodules:
     - Gyro
     - Sequencer
 <br><br>
 
-Want to wipe the framework? There are two ways:
-<br><br>
-1. Wipe the specific file
-- Change the executing function from (executing function) to (wipe function)
+### Want to wipe the framework? There are two ways:
+1. #### Wipe the specific file
+- Change the executing function from `executing function` to `wipe function`.
 - Run the code.
 <br><br>
-2. Wipe everything (aka performing a factory reset)
+2. #### Wipe everything (aka performing a factory reset)
 - With SPIKE app - Connect your hub for this
     - Select the hub menu on the top left.
     - Click on the ellipses.
@@ -61,3 +60,8 @@ Want to wipe the framework? There are two ways:
     - Let the purple light flash 3 times, then let go for a very short time and hold down again.
     - Hold until you cycle on red (the cycle is turquoise, yellow, red). Take your time on this.
     - Once you land on red, let go of the power button.
+<br>
+
+### License:
+
+The SolarisLib Handbook will document the License. The MIT and other Licenses will supplement.
