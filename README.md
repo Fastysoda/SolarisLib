@@ -64,4 +64,4 @@ Placeholder
 
 ### License:
 
-The SolarisLib Handbook will document the License. The MIT and other Licenses will supplement.
+The SolarisLib Handbook will document the License. The MIT, GNU, and other Licenses may supplement.
