@@ -32,7 +32,7 @@ Placeholder
 <br><br>
 
 ### Setup: deploying the library
-- Download and open the file `root` (specify name).
+- Download and open the file `SolarisLib - Package.llsp3` (specify name).
 - Connect to your hub.
 - Make sure you run this on an obscure slot (such as slot `19`).
 - Run the code.
