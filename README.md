@@ -11,9 +11,8 @@
 
 - Written language is in Python
 - Contains the following submodules:
-    - Gyro
-    - PID (planned for the future)
-    - Color sensor
+    - Helper and Wrapper functions
+    - Gyro Turning and Correction
     - Dictionary/sequencer
 
 Started by a TRC veteran in Bellevue International School, SolarisLib brings reliable and streamlined integration of requisite FLL tools and plugins such as gyros, sequencing, and tuning to SPIKE 3 firmware.
@@ -31,6 +30,27 @@ Started by a TRC veteran in Bellevue International School, SolarisLib brings rel
 Placeholder
 <br><br>
 
+### File Structure:
+```bash
+__init__.py/
+│
+├─ tools/                                                            # Miscellaneous functions.
+│    ├─ tools.movement(distance, steering, velocity)                 # A wrapper function that returns the parameters inputted in `motor_pair.move_for_degrees()`. Awaitable.
+│    └─ tools.calibrate(motor_pair, sequencer_color_sensor = None)   # Instantiate the motor_pair and color sensors for the other modules to work properly.
+│
+├─ sequencer/
+│    ├─ sequencer.add_instance(function, slot, color[constant])      # Assigns a mission function with a number slot and color. Used for the `sequencer()` runtime. Color sensor required.
+│    └─ sequencer.run()                                              # The runtime for the sequencer.
+│
+├─ gyro/                                                             # Utilizes the hub's gyroscope to do controlled movement.
+│    ├─ gyro.straight(distance, velocity)                            # Corrects angular errors during linear movement going for a relative distance in degrees.
+│    └─ gyro.turn(turning, steering, velocity)                       # Turns to a constant angle at various steering modes.
+│
+└─ help(command = None)                                              # Acts as a knowledge base for the above modules. Leave parameters blank for all modules and input a module of choice in quotes.
+
+```
+
+
 ### Setup: deploying the library
 - Download and open the file `SolarisLib - Package.llsp3` (specify name).
 - Connect to your hub.
@@ -39,9 +59,11 @@ Placeholder
 <br><br>
 
 ### Application:
-- There are `???` submodules:
+- There are `4` modules:
     - Gyro
     - Sequencer
+    - Tools
+    - Help
 <br><br>
 
 ### Want to wipe the framework? There are two ways:
