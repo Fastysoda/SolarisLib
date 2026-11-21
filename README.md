@@ -1,8 +1,8 @@
-###### Effective 2026.11.02 (Version #2 Latest)
+###### Effective 2026.11.20 (Version #8 Latest)
 ## SolarisLib v.0.1 (alpha)
 
 
->[!NOTE]
+>[!IMPORTANT]
 >Rough draft (not final)
 >
 >May become part of official TrcLib - FLL in the future
@@ -40,6 +40,7 @@ __init__.py/
 │
 ├─ sequencer/
 │    ├─ sequencer.add_instance(function, slot, color[constant])      # Assigns a mission function with a number slot and color. Used for the `sequencer()` runtime. Color sensor required.
+│    ├─ sequencer.calibrate(color_sensor_port)                       # Detected = color_sensor.color(port)
 │    └─ sequencer.run()                                              # The runtime for the sequencer.
 │
 ├─ gyro/                                                             # Utilizes the hub's gyroscope to do controlled movement.
