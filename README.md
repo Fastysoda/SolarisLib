@@ -15,7 +15,7 @@
     - Gyro Turning and Correction
     - Dictionary/sequencer
 
-Started by another TRC veteran at Bellevue International School, HorizonLib and SolarisLib brings reliable and streamlined integration of requisite FLL tools and plugins such as gyros, sequencing, and tuning to SPIKE 3 firmware in a simpler format
+Started by another TRC veteran at Bellevue International School, HorizonLib and SolarisLib bring reliable and streamlined integration of requisite FLL tools and plugins such as gyros, sequencing, and tuning to SPIKE 3 firmware in a simpler format
 
 - **More in the first, less in the second** - By investing heavily in core frameworks early on, Solaris enables teams to accelerate future development with zero extra effort.
 
