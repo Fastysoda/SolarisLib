@@ -1,5 +1,5 @@
-###### Effective 2026.11.20 (Version #8 Latest)
-## SolarisLib v.0.1 (alpha)
+###### Effective 2026.12.9 (Version #0.1 Latest)
+## HorizonLib/SolarisLib (Block) v.0.0.2 (pre-alpha)
 
 
 >[!IMPORTANT]
@@ -9,53 +9,30 @@
 
 <br>
 
-- Written language is in Python
+- Written language is the Block Code Format
 - Contains the following submodules:
     - Helper and Wrapper functions
     - Gyro Turning and Correction
     - Dictionary/sequencer
 
-Started by a TRC veteran in Bellevue International School, SolarisLib brings reliable and streamlined integration of requisite FLL tools and plugins such as gyros, sequencing, and tuning to SPIKE 3 firmware.
+Started by another TRC veteran at Bellevue International School, HorizonLib and SolarisLib brings reliable and streamlined integration of requisite FLL tools and plugins such as gyros, sequencing, and tuning to SPIKE 3 firmware in a simpler format
 
 - **More in the first, less in the second** - By investing heavily in core frameworks early on, Solaris enables teams to accelerate future development with zero extra effort.
 
 - **Straight-forward install** - Deploy the library to your robot by simply running the mission in the app. Updated your code? Run it again to override your old code.
 
-- **Customizability** - Solaris already provides error correction submodules and other improvements such as helper functions, but you can fork this repository to configure this framework specifically for your team.
+- **Customizability** - Horizon provides custom blocks alongside pre-existing blocks.
 
-- **Lightweight** - Built using vanilla LEGO Micropython using no other external imports.
+- **Lightweight** - Built using vanilla LEGO Block Code and can be used in other programs
 <br><br>
 
 ### How it works:
-Placeholder
-<br><br>
-
-### File Structure:
-```bash
-__init__.py/
-│
-├─ tools/                                                            # Miscellaneous functions.
-│    ├─ tools.movement(distance, steering, velocity)                 # A wrapper function that returns the parameters inputted in `motor_pair.move_for_degrees()`. Awaitable.
-│    └─ tools.calibrate(motor_pair, sequencer_color_sensor = None)   # Instantiate the motor_pair and color sensors for the other modules to work properly.
-│
-├─ sequencer/
-│    ├─ sequencer.add_instance(function, slot, color[constant])      # Assigns a mission function with a number slot and color. Used for the `sequencer()` runtime. Color sensor required.
-│    ├─ sequencer.calibrate(color_sensor_port)                       # Detected = color_sensor.color(port)
-│    └─ sequencer.run()                                              # The runtime for the sequencer.
-│
-├─ gyro/                                                             # Utilizes the hub's gyroscope to do controlled movement.
-│    ├─ gyro.straight(distance, velocity)                            # Corrects angular errors during linear movement going for a relative distance in degrees.
-│    └─ gyro.turn(turning, steering, velocity)                       # Turns to a constant angle at various steering modes.
-│
-└─ help(command = None)                                              # Acts as a knowledge base for the above modules. Leave parameters blank for all modules and input a module of choice in quotes.
-
-```
-
+Using the custom blocks feature in Block Code, many of HorizonLib's blocks are designed for simplicity and swiftness.
 
 ### Setup: deploying the library
-- Download and open the file `SolarisLib - Package.llsp3` (specify name).
+- Download and open the file `HorizonLib Factory Settings.llsp3` (specify name).
 - Connect to your hub.
-- Make sure you run this on an obscure slot (such as slot `19`).
+- Make sure you run this on an obscure slot (such as slot `20`).
 - Run the code.
 <br><br>
 
@@ -68,9 +45,9 @@ __init__.py/
 <br><br>
 
 ### Want to wipe the framework? There are two ways:
-1. #### Wipe the specific file
-- Change the executing function from `executing function` to `wipe function`.
-- Run the code.
+1. #### Wipe the custom blocks
+- Cut wherever the custom blocks are being used
+- Cut the custom block definitions
 <br><br>
 2. #### Wipe everything (aka performing a factory reset)
 - With SPIKE app - Connect your hub for this
