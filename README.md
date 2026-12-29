@@ -14,6 +14,14 @@
     - Helper and Wrapper functions
     - Gyro Turning and Correction
     - Dictionary/sequencer
+>[!Tip]
+>HorizonLib is designed to be tuned to your liking. Gyroscope implentation is very limited and is in early access.
+
+>[!Caution]
+>The code in this project is not interchangeable with SolarisLib's Python variant (the original branch). Open a problem and specify which version of SolarisLib you are using should anything arise.
+
+>[!Warning]
+>It is inadvisable to follow SolarisLib's instructions and directly port it from Python to Block as there are certain things that are available in Python but are not available in Block code. When contributing, contribute to the correct branches.
 
 Started by another TRC veteran at Bellevue International School, HorizonLib and SolarisLib bring reliable and streamlined integration of requisite FLL tools and plugins such as gyros, sequencing, and tuning to SPIKE 3 firmware in a simpler format
 
