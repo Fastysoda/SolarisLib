@@ -19,8 +19,8 @@ Started by a TRC veteran in Bellevue International School, SolarisLib brings rel
 - **Lightweight** - Built using vanilla LEGO Micropython using no other external imports.
 <br><br>
 
-### How it works:
-You download the `SolarisLib - Package.llsp3` file and run the code with your hub connected. This essentially puts everything into the flash memory of the SPIKE hub. Once done, the program will terminate itself from running and you can use the entire library. To start, declare an import from the library for the desired submodule. For instance:
+### How to setup:
+You download the `SolarisLib - Package.llsp3` file and run the code with your hub connected on an obscure slot such as slot `19`. This essentially puts everything into the flash memory of the SPIKE hub. Once done, the program will terminate itself from running and you can use the entire library. To start, declare an import from the library for the desired submodule. For instance:
 ```python
 from solaris_lib import sequencer
 
@@ -70,15 +70,6 @@ __init__.py/
      └─ # coming soon!
 
 ```
-
-
-### Setup: deploying the library
-- Download and open the file `SolarisLib - Package.llsp3`.
-- Connect to your hub.
-- Make sure you run this on an obscure slot (such as slot `19`).
-- Run the code.
-<br><br>
-
 ### Application:
 - There are `4` modules:
     - Info
