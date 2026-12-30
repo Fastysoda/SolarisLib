@@ -40,8 +40,7 @@ Using the custom blocks feature in Block Code, many of HorizonLib's blocks are d
 ### Setup: deploying the library
 - Download and open the file `HorizonLib Factory Settings.llsp3` (specify name).
 - Connect to your hub.
-- Make sure you run this on an obscure slot (such as slot `20`).
-- Run the code.
+- Run and edit the code.
 <br><br>
 
 ### Application:
