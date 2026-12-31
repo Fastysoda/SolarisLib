@@ -32,12 +32,6 @@ def move(deg:int, ste:int, vel:int, accel=750, decel=750):
         acceleration=accel, deceleration=decel
     )
 
-async def show_gyro_angle(select_tuple):
-    try:
-        display.text('Gyro: ' + str(motion_sensor.tilt_angles()[select_tuple] * -0.1) + '°')
-    except:
-        pass
-
 async def gyro_turn(turn:int, ste:int, vel:int):
     if turn > 0:
         motion_sensor.reset_yaw(0)
