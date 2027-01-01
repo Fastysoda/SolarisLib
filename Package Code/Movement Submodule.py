@@ -1,8 +1,7 @@
 # --- 1. Library Imports ---
 
-from app import display
 from hub import port, motion_sensor
-import time, motor, motor_pair, runloop
+import motor, motor_pair, runloop
 
 # --- 2. Setup ---
 
@@ -60,7 +59,6 @@ async def lqr_turn(goal_deg, max_speed): # k_pos=8.78, k_vel=0.75, max_speed=450
     await runloop.sleep_ms(50)
 
     while True:
-
         yaw = motion_sensor.tilt_angles()[0] * -0.1
         rate = motion_sensor.angular_velocity(False)[2] * -0.1
         error = goal_deg - yaw
