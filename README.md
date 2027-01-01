@@ -1,5 +1,5 @@
-###### Effective 2026.12.31 (Version #28 Latest)
-## SolarisLib v.0.4 (beta)
+###### Effective 2027.01.01 (Version #34 Latest)
+## SolarisLib v.0.5 (beta)
 
 
 >[!IMPORTANT]
@@ -12,9 +12,9 @@ Started by a TRC veteran in Bellevue International School, SolarisLib brings rel
 
 - **More in the first, less in the second** - By investing heavily in core frameworks early on, Solaris enables teams to accelerate future development with zero extra effort.
 
-- **Straight-forward install** - Deploy the library to your robot by simply running the mission in the app. Updated your code? Run it again to override your old code.
+- **Straight-forward install** - Deploy the library to your robot by simply running the mission in the app and following the directions on the console. Updated your code? Run it again to override your old code.
 
-- **Customizability** - Solaris already provides awesome tools and enhancements, but you can fork this repository to configure this framework specifically for you.
+- **Customizability** - Solaris already provides awesome and intuitive tools and enhancements, but you can fork this repository to configure this framework specifically for you.
 
 - **Lightweight** - Built using vanilla LEGO Micropython using no other external imports.
 <br><br>
@@ -68,13 +68,12 @@ If you no longer wish to keep SolarisLib on your hub but want to retain all your
 ```bash
 __init__.py/
 │
-├─ info/      # Acts as a knowledge base for the library and its modules.
-│    ├─ info.about()                                                 # Displays information about the library, legal, and statistics.
-│    └─ info.glossary(command = None)                                # Explains all modules and their uses. Or, explain just one specific module. Leave parameters blank for all modules and input a module of choice in quotes.
+├─ about()                                                 # Displays information about the library, legal, and statistics.
+├─ glossary(command = None)                                # Explains all modules and their uses. Or, explain just one specific module. Leave parameters blank for all modules and input a module of choice in quotes.
 │
 ├─ movement/  # Movement essentials and enhancements.
 │    ├─ movement.pairing_movement(pair, left_motor, right_motor)     # Motor pairs for library essentials. Without calling, default is PAIR_1 with port.A and port.B.
-│    ├─ movement.move(degrees, steering, velocity)                   # A wrapper function that returns the parameters inputted in `motor_pair.move_for_degrees()`. Awaitable.
+│    ├─ movement.move(deg, ste, vel, accel=750, decel=750)           # A wrapper function that returns the parameters inputted in `motor_pair.move_for_degrees()` as degrees, steering, and velocity as required arguments while acceleration and deceleration are optional. Awaitable.
 │    ├─ movement.gyro_turn(turning, steering, velocity)              # Uses gyro to turn to a constant angle at various steering modes.
 │    ├─ movement.gyro_forward(distance, velocity)                    # Uses gyro with k-proportional gains to self-correct angular errors during linear movement going for a relative distance in degrees.
 │    ├─ movement.set_lqr_controller(k_pos, k_vel, min_speed)         # (HEAVY DEVELOPMENT) Sets LQR gains for LQR related gyro movement.
