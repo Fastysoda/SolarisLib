@@ -8,7 +8,7 @@ import color_sensor
 
 # 2.1 Optional Settings (normal during execution by default) using setting() function
 allow_sfx = False    # Allow sound effects (Boolean)
-orientation = 0      # Set light matrix orientation (Integer)
+orientation = 0       # Set light matrix orientation (Integer)
 
 # 2.2 Initialize Sequencer Dictionary
 MISSION_MAP = {}
@@ -160,7 +160,7 @@ def run(color_port_input:int):
                 await runloop.sleep_ms(500)
 
             await runloop.sleep_ms(100)
-    
+
     # 3.2.4 Cancel Active Loop
     async def cancel():
         while True:
@@ -186,8 +186,8 @@ def run(color_port_input:int):
             # Active (external behavior)
             abort_procedure()                     # Stops all moving motors
             sfx(sfx_stop)                         # Stop chime
-            light.color(light.POWER, color.RED)   # Illuninate red to signal stoppage
+            light.color(light.POWER, color.RED)    # Illuninate red to signal stoppage
             time.sleep_ms(100)
-            
+
             while button.pressed(button.LEFT):    # Prevent double-triggering
                 time.sleep_ms(50)
